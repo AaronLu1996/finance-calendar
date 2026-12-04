@@ -1591,15 +1591,15 @@
       "description": {
         "Reference Period": "2027-01",
         "Release": "ISM Services PMI Report",
-        "Schedule Method": "Fallback: ISM third-business-day rule"
+        "Schedule Method": "Official ISM press release via PR Newswire"
       },
-      "end": "2027-01-06T10:30:00-05:00",
+      "end": "2027-01-07T10:30:00-05:00",
       "kind": "ism_services",
       "metadata": {},
       "scope": "macro:ism",
       "source": "Institute for Supply Management (ISM)",
-      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
-      "start": "2027-01-06T10:00:00-05:00",
+      "source_url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
+      "start": "2027-01-07T10:00:00-05:00",
       "summary": "🇺🇸 ISM 服务业 PMI",
       "uid": "macro-US-ISM_SERVICES-2027-01@finance-calendar"
     },
@@ -3231,6 +3231,6 @@
       "uid": "macro-US-UNEMPLOYMENT-2027-11@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-03T14:40:03+00:00",
+  "updated_at": "2026-12-04T20:26:56+00:00",
   "version": 1
 }
