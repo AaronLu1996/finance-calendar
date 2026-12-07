@@ -108,6 +108,58 @@
       "all_day": true,
       "category": "earnings",
       "description": {
+        "Company": "Alibaba Group Holding Limited",
+        "EPS Estimate": "15.18",
+        "Earnings Date": "2027-02-17",
+        "Earnings Time": "TAS",
+        "Fiscal Quarter": "2027Q1",
+        "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
+        "Revenue Estimate": "3.051e+11",
+        "Ticker": "BABA"
+      },
+      "end": "2027-02-18",
+      "kind": "earnings",
+      "metadata": {
+        "company": "Alibaba Group Holding Limited",
+        "ticker": "BABA"
+      },
+      "scope": "earnings:BABA",
+      "source": "Yahoo Finance via yfinance",
+      "source_url": "https://finance.yahoo.com/quote/BABA/",
+      "start": "2027-02-17",
+      "summary": "📊 BABA · Alibaba Group Holding Limited 财报 [TAS]",
+      "uid": "earnings-BABA-2027Q1@finance-calendar"
+    },
+    {
+      "all_day": true,
+      "category": "earnings",
+      "description": {
+        "Company": "Costco Wholesale Corporation",
+        "EPS Estimate": "4.912",
+        "Earnings Date": "2026-12-10",
+        "Earnings Time": "TAS",
+        "Fiscal Quarter": "2026Q4",
+        "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
+        "Revenue Estimate": "7.485e+10",
+        "Ticker": "COST"
+      },
+      "end": "2026-12-11",
+      "kind": "earnings",
+      "metadata": {
+        "company": "Costco Wholesale Corporation",
+        "ticker": "COST"
+      },
+      "scope": "earnings:COST",
+      "source": "Yahoo Finance via yfinance",
+      "source_url": "https://finance.yahoo.com/quote/COST/",
+      "start": "2026-12-10",
+      "summary": "📊 COST · Costco Wholesale Corporation 财报 [TAS]",
+      "uid": "earnings-COST-2026Q4@finance-calendar"
+    },
+    {
+      "all_day": true,
+      "category": "earnings",
+      "description": {
         "Company": "Alphabet Inc.",
         "EPS Estimate": "3.253",
         "Earnings Date": "2027-02-03",
@@ -129,6 +181,58 @@
       "start": "2027-02-03",
       "summary": "📊 GOOGL · Alphabet Inc. 财报 [TAS]",
       "uid": "earnings-GOOGL-2027Q1@finance-calendar"
+    },
+    {
+      "all_day": true,
+      "category": "earnings",
+      "description": {
+        "Company": "Intel Corporation",
+        "EPS Estimate": "0.2489",
+        "Earnings Date": "2027-01-28",
+        "Earnings Time": "TAS",
+        "Fiscal Quarter": "2027Q1",
+        "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
+        "Revenue Estimate": "1.562e+10",
+        "Ticker": "INTC"
+      },
+      "end": "2027-01-29",
+      "kind": "earnings",
+      "metadata": {
+        "company": "Intel Corporation",
+        "ticker": "INTC"
+      },
+      "scope": "earnings:INTC",
+      "source": "Yahoo Finance via yfinance",
+      "source_url": "https://finance.yahoo.com/quote/INTC/",
+      "start": "2027-01-28",
+      "summary": "📊 INTC · Intel Corporation 财报 [TAS]",
+      "uid": "earnings-INTC-2027Q1@finance-calendar"
+    },
+    {
+      "all_day": true,
+      "category": "earnings",
+      "description": {
+        "Company": "McDonald's Corporation",
+        "EPS Estimate": "3.171",
+        "Earnings Date": "2027-02-11",
+        "Earnings Time": "TAS",
+        "Fiscal Quarter": "2027Q1",
+        "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
+        "Revenue Estimate": "7.082e+09",
+        "Ticker": "MCD"
+      },
+      "end": "2027-02-12",
+      "kind": "earnings",
+      "metadata": {
+        "company": "McDonald's Corporation",
+        "ticker": "MCD"
+      },
+      "scope": "earnings:MCD",
+      "source": "Yahoo Finance via yfinance",
+      "source_url": "https://finance.yahoo.com/quote/MCD/",
+      "start": "2027-02-11",
+      "summary": "📊 MCD · McDonald's Corporation 财报 [TAS]",
+      "uid": "earnings-MCD-2027Q1@finance-calendar"
     },
     {
       "all_day": true,
@@ -212,6 +316,32 @@
       "all_day": true,
       "category": "earnings",
       "description": {
+        "Company": "Netflix, Inc.",
+        "EPS Estimate": "0.6757",
+        "Earnings Date": "2027-01-19",
+        "Earnings Time": "TAS",
+        "Fiscal Quarter": "2027Q1",
+        "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
+        "Revenue Estimate": "1.345e+10",
+        "Ticker": "NFLX"
+      },
+      "end": "2027-01-20",
+      "kind": "earnings",
+      "metadata": {
+        "company": "Netflix, Inc.",
+        "ticker": "NFLX"
+      },
+      "scope": "earnings:NFLX",
+      "source": "Yahoo Finance via yfinance",
+      "source_url": "https://finance.yahoo.com/quote/NFLX/",
+      "start": "2027-01-19",
+      "summary": "📊 NFLX · Netflix, Inc. 财报 [TAS]",
+      "uid": "earnings-NFLX-2027Q1@finance-calendar"
+    },
+    {
+      "all_day": true,
+      "category": "earnings",
+      "description": {
         "Company": "NVIDIA Corporation",
         "EPS Estimate": "2.88",
         "Earnings Date": "2027-02-24",
@@ -233,6 +363,58 @@
       "start": "2027-02-24",
       "summary": "📊 NVDA · NVIDIA Corporation 财报 [TAS]",
       "uid": "earnings-NVDA-2027Q1@finance-calendar"
+    },
+    {
+      "all_day": true,
+      "category": "earnings",
+      "description": {
+        "Company": "Oracle Corporation",
+        "EPS Estimate": "1.89",
+        "Earnings Date": "2026-12-14",
+        "Earnings Time": "TAS",
+        "Fiscal Quarter": "2026Q4",
+        "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
+        "Revenue Estimate": "2.133e+10",
+        "Ticker": "ORCL"
+      },
+      "end": "2026-12-15",
+      "kind": "earnings",
+      "metadata": {
+        "company": "Oracle Corporation",
+        "ticker": "ORCL"
+      },
+      "scope": "earnings:ORCL",
+      "source": "Yahoo Finance via yfinance",
+      "source_url": "https://finance.yahoo.com/quote/ORCL/",
+      "start": "2026-12-14",
+      "summary": "📊 ORCL · Oracle Corporation 财报 [TAS]",
+      "uid": "earnings-ORCL-2026Q4@finance-calendar"
+    },
+    {
+      "all_day": true,
+      "category": "earnings",
+      "description": {
+        "Company": "Tesla, Inc.",
+        "EPS Estimate": "0.5033",
+        "Earnings Date": "2027-01-27",
+        "Earnings Time": "TAS",
+        "Fiscal Quarter": "2027Q1",
+        "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
+        "Revenue Estimate": "2.91e+10",
+        "Ticker": "TSLA"
+      },
+      "end": "2027-01-28",
+      "kind": "earnings",
+      "metadata": {
+        "company": "Tesla, Inc.",
+        "ticker": "TSLA"
+      },
+      "scope": "earnings:TSLA",
+      "source": "Yahoo Finance via yfinance",
+      "source_url": "https://finance.yahoo.com/quote/TSLA/",
+      "start": "2027-01-27",
+      "summary": "📊 TSLA · Tesla, Inc. 财报 [TAS]",
+      "uid": "earnings-TSLA-2027Q1@finance-calendar"
     },
     {
       "all_day": true,
@@ -261,6 +443,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-03T14:40:03+00:00",
+  "updated_at": "2026-12-07T03:54:45+00:00",
   "version": 1
 }
