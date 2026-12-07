@@ -20,6 +20,14 @@ stocks:
   - GOOGL
   - META
   - AMZN
+  - TSLA
+  - INTC
+  - ORCL
+  - AVGO
+  - NFLX
+  - MCD
+  - BABA
+  - COST
 
 macro:
   nfp: true
