@@ -5,12 +5,12 @@
       "category": "earnings",
       "description": {
         "Company": "Apple Inc.",
-        "EPS Estimate": "2.914",
+        "EPS Estimate": "2.916",
         "Earnings Date": "2027-01-28",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "1.564e+11",
+        "Revenue Estimate": "1.566e+11",
         "Ticker": "AAPL"
       },
       "end": "2027-01-29",
@@ -135,12 +135,12 @@
       "category": "earnings",
       "description": {
         "Company": "Costco Wholesale Corporation",
-        "EPS Estimate": "4.914",
+        "EPS Estimate": "4.932",
         "Earnings Date": "2026-12-10",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2026Q4",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "7.485e+10",
+        "Revenue Estimate": "7.502e+10",
         "Ticker": "COST"
       },
       "end": "2026-12-11",
@@ -270,7 +270,7 @@
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "9.668e+10",
+        "Revenue Estimate": "9.669e+10",
         "Ticker": "MSFT"
       },
       "end": "2027-01-28",
@@ -317,7 +317,7 @@
       "category": "earnings",
       "description": {
         "Company": "Netflix, Inc.",
-        "EPS Estimate": "0.6757",
+        "EPS Estimate": "0.6755",
         "Earnings Date": "2027-01-19",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -369,7 +369,7 @@
       "category": "earnings",
       "description": {
         "Company": "Oracle Corporation",
-        "EPS Estimate": "1.89",
+        "EPS Estimate": "1.889",
         "Earnings Date": "2026-12-14",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2026Q4",
@@ -443,6 +443,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-08T10:20:20+00:00",
+  "updated_at": "2026-12-08T23:16:45+00:00",
   "version": 1
 }
