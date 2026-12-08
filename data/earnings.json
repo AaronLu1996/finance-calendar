@@ -213,12 +213,12 @@
       "category": "earnings",
       "description": {
         "Company": "McDonald's Corporation",
-        "EPS Estimate": "3.171",
+        "EPS Estimate": "3.173",
         "Earnings Date": "2027-02-11",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "7.082e+09",
+        "Revenue Estimate": "7.085e+09",
         "Ticker": "MCD"
       },
       "end": "2027-02-12",
@@ -291,12 +291,12 @@
       "category": "earnings",
       "description": {
         "Company": "Micron Technology, Inc.",
-        "EPS Estimate": "38.19",
+        "EPS Estimate": "38.26",
         "Earnings Date": "2026-12-17",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2026Q4",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "6.169e+10",
+        "Revenue Estimate": "6.192e+10",
         "Ticker": "MU"
       },
       "end": "2026-12-18",
@@ -443,6 +443,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-07T03:54:45+00:00",
+  "updated_at": "2026-12-08T01:30:41+00:00",
   "version": 1
 }
