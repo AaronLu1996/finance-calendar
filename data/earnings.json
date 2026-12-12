@@ -83,7 +83,7 @@
       "category": "earnings",
       "description": {
         "Company": "Broadcom Inc.",
-        "EPS Estimate": "4.261",
+        "EPS Estimate": "3.828",
         "Earnings Date": "2027-03-03",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -135,12 +135,12 @@
       "category": "earnings",
       "description": {
         "Company": "Costco Wholesale Corporation",
-        "EPS Estimate": "4.918",
+        "EPS Estimate": "4.932",
         "Earnings Date": "2027-03-04",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "7.659e+10",
+        "Revenue Estimate": "7.502e+10",
         "Ticker": "COST"
       },
       "end": "2027-03-05",
@@ -317,7 +317,7 @@
       "category": "earnings",
       "description": {
         "Company": "Netflix, Inc.",
-        "EPS Estimate": "0.676",
+        "EPS Estimate": "0.6765",
         "Earnings Date": "2027-01-19",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -443,6 +443,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-12T05:25:00+00:00",
+  "updated_at": "2026-12-12T14:07:32+00:00",
   "version": 1
 }
