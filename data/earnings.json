@@ -83,7 +83,7 @@
       "category": "earnings",
       "description": {
         "Company": "Broadcom Inc.",
-        "EPS Estimate": "4.258",
+        "EPS Estimate": "4.261",
         "Earnings Date": "2027-03-03",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -109,12 +109,12 @@
       "category": "earnings",
       "description": {
         "Company": "Alibaba Group Holding Limited",
-        "EPS Estimate": "15.18",
+        "EPS Estimate": "15.01",
         "Earnings Date": "2027-02-17",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "3.051e+11",
+        "Revenue Estimate": "3.045e+11",
         "Ticker": "BABA"
       },
       "end": "2027-02-18",
@@ -135,12 +135,12 @@
       "category": "earnings",
       "description": {
         "Company": "Costco Wholesale Corporation",
-        "EPS Estimate": "5.133",
+        "EPS Estimate": "4.918",
         "Earnings Date": "2027-03-04",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "7.649e+10",
+        "Revenue Estimate": "7.659e+10",
         "Ticker": "COST"
       },
       "end": "2027-03-05",
@@ -291,7 +291,7 @@
       "category": "earnings",
       "description": {
         "Company": "Micron Technology, Inc.",
-        "EPS Estimate": "38.28",
+        "EPS Estimate": "38.29",
         "Earnings Date": "2026-12-17",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2026Q4",
@@ -317,7 +317,7 @@
       "category": "earnings",
       "description": {
         "Company": "Netflix, Inc.",
-        "EPS Estimate": "0.6759",
+        "EPS Estimate": "0.676",
         "Earnings Date": "2027-01-19",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -369,7 +369,7 @@
       "category": "earnings",
       "description": {
         "Company": "Oracle Corporation",
-        "EPS Estimate": "1.889",
+        "EPS Estimate": "1.89",
         "Earnings Date": "2026-12-14",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2026Q4",
@@ -443,6 +443,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-11T14:14:22+00:00",
+  "updated_at": "2026-12-12T05:25:00+00:00",
   "version": 1
 }
