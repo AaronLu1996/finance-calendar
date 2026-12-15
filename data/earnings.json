@@ -291,12 +291,12 @@
       "category": "earnings",
       "description": {
         "Company": "Micron Technology, Inc.",
-        "EPS Estimate": "38.36",
+        "EPS Estimate": "38.44",
         "Earnings Date": "2026-12-17",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2026Q4",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "6.207e+10",
+        "Revenue Estimate": "6.216e+10",
         "Ticker": "MU"
       },
       "end": "2026-12-18",
@@ -318,14 +318,14 @@
       "description": {
         "Company": "Netflix, Inc.",
         "EPS Estimate": "0.6765",
-        "Earnings Date": "2027-01-19",
+        "Earnings Date": "2027-01-21",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
         "Revenue Estimate": "1.345e+10",
         "Ticker": "NFLX"
       },
-      "end": "2027-01-20",
+      "end": "2027-01-22",
       "kind": "earnings",
       "metadata": {
         "company": "Netflix, Inc.",
@@ -334,7 +334,7 @@
       "scope": "earnings:NFLX",
       "source": "Yahoo Finance via yfinance",
       "source_url": "https://finance.yahoo.com/quote/NFLX/",
-      "start": "2027-01-19",
+      "start": "2027-01-21",
       "summary": "📊 NFLX · Netflix, Inc. 财报 [TAS]",
       "uid": "earnings-NFLX-2027Q1@finance-calendar"
     },
@@ -369,12 +369,12 @@
       "category": "earnings",
       "description": {
         "Company": "Oracle Corporation",
-        "EPS Estimate": "1.89",
+        "EPS Estimate": "2.021",
         "Earnings Date": "2026-12-14",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2026Q4",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "2.132e+10",
+        "Revenue Estimate": "2.336e+10",
         "Ticker": "ORCL"
       },
       "end": "2026-12-15",
@@ -443,6 +443,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-14T13:09:19+00:00",
+  "updated_at": "2026-12-15T09:42:48+00:00",
   "version": 1
 }
