@@ -265,12 +265,12 @@
       "category": "earnings",
       "description": {
         "Company": "Microsoft Corporation",
-        "EPS Estimate": "4.853",
+        "EPS Estimate": "4.851",
         "Earnings Date": "2027-01-27",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "9.669e+10",
+        "Revenue Estimate": "9.667e+10",
         "Ticker": "MSFT"
       },
       "end": "2027-01-28",
@@ -291,12 +291,12 @@
       "category": "earnings",
       "description": {
         "Company": "Micron Technology, Inc.",
-        "EPS Estimate": "43.5",
+        "EPS Estimate": "43.59",
         "Earnings Date": "2027-03-24",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "6.806e+10",
+        "Revenue Estimate": "6.855e+10",
         "Ticker": "MU"
       },
       "end": "2027-03-25",
@@ -395,12 +395,12 @@
       "category": "earnings",
       "description": {
         "Company": "Tesla, Inc.",
-        "EPS Estimate": "0.5069",
+        "EPS Estimate": "0.5015",
         "Earnings Date": "2027-01-27",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "2.905e+10",
+        "Revenue Estimate": "2.909e+10",
         "Ticker": "TSLA"
       },
       "end": "2027-01-28",
@@ -443,6 +443,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-18T17:29:45+00:00",
+  "updated_at": "2026-12-19T04:28:26+00:00",
   "version": 1
 }
