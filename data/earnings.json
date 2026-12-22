@@ -31,7 +31,7 @@
       "category": "earnings",
       "description": {
         "Company": "Advanced Micro Devices, Inc.",
-        "EPS Estimate": "2.932",
+        "EPS Estimate": "2.938",
         "Earnings Date": "2027-02-02",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -213,12 +213,12 @@
       "category": "earnings",
       "description": {
         "Company": "McDonald's Corporation",
-        "EPS Estimate": "3.178",
+        "EPS Estimate": "3.18",
         "Earnings Date": "2027-02-11",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "7.083e+09",
+        "Revenue Estimate": "7.085e+09",
         "Ticker": "MCD"
       },
       "end": "2027-02-12",
@@ -244,7 +244,7 @@
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "7.517e+10",
+        "Revenue Estimate": "7.519e+10",
         "Ticker": "META"
       },
       "end": "2027-01-28",
@@ -395,12 +395,12 @@
       "category": "earnings",
       "description": {
         "Company": "Tesla, Inc.",
-        "EPS Estimate": "0.5023",
+        "EPS Estimate": "0.5039",
         "Earnings Date": "2027-01-27",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "2.911e+10",
+        "Revenue Estimate": "2.913e+10",
         "Ticker": "TSLA"
       },
       "end": "2027-01-28",
@@ -443,6 +443,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-22T05:58:28+00:00",
+  "updated_at": "2026-12-22T18:54:29+00:00",
   "version": 1
 }
